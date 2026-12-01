@@ -22,5 +22,7 @@ Or copy the code into a Google Colab cell and press Run.
 ## Sample Conversation
 You: hello <br>
 Chatbot: Hi! <br>
-You: bye <br>
+You: how are you <br>
+Chatbot: I'm fine, thanks! <br>
+you: bye <br>
 Chatbot: Goodbye! <br>
